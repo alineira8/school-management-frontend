@@ -5,6 +5,7 @@ import Login from './pages/Login'
 import Dashboard from './pages/Dashboard'
 import Students from './pages/Students'
 import Classes from './pages/Classes'
+import Users from './pages/Users'
 import Placeholder from './pages/Placeholder'
 
 const STAFF = ['ADMIN', 'TEACHER']
@@ -23,7 +24,7 @@ export default function App() {
           <Route path="/announcements" element={<Placeholder title="Announcements" />} />
 
           <Route element={<ProtectedRoute roles={['ADMIN']} />}>
-            <Route path="/users" element={<Placeholder title="Users" />} />
+            <Route path="/users" element={<Users />} />
           </Route>
 
           <Route element={<ProtectedRoute roles={STAFF} />}>

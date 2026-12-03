@@ -178,3 +178,8 @@ tbody tr:hover { background: #f8fafc; }
 .pill-red { background: #fdecea; color: var(--danger); }
 .pill-gray { background: #eceff3; color: #4b5663; }
 .empty { text-align: center; color: var(--muted); padding: 24px; }
+
+
+/* small buttons and user actions */
+.btn-small { padding: 6px 10px; font-size: 13px; }
+.actions { flex-wrap: wrap; }
