@@ -28,8 +28,14 @@ api.interceptors.response.use(
 
 // turns any error into a message the user can read
 export function errorMessage(error) {
-  if (error.response?.data?.error) {
-    return error.response.data.error
+  const data = error.response?.data
+  if (data?.fields) {
+    return Object.entries(data.fields)
+      .map(([field, msg]) => `${field}: ${msg}`)
+      .join('. ')
+  }
+  if (data?.error) {
+    return data.error
   }
   if (error.response) {
     return 'Something went wrong. Please try again.'
