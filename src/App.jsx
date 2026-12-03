@@ -3,6 +3,8 @@ import ProtectedRoute from './auth/ProtectedRoute'
 import Layout from './components/Layout'
 import Login from './pages/Login'
 import Dashboard from './pages/Dashboard'
+import Students from './pages/Students'
+import Classes from './pages/Classes'
 import Placeholder from './pages/Placeholder'
 
 const STAFF = ['ADMIN', 'TEACHER']
@@ -25,8 +27,8 @@ export default function App() {
           </Route>
 
           <Route element={<ProtectedRoute roles={STAFF} />}>
-            <Route path="/students" element={<Placeholder title="Students" />} />
-            <Route path="/classes" element={<Placeholder title="Classes" />} />
+            <Route path="/students" element={<Students />} />
+            <Route path="/classes" element={<Classes />} />
             <Route path="/attendance" element={<Placeholder title="Attendance" />} />
             <Route path="/grades" element={<Placeholder title="Grades" />} />
           </Route>
