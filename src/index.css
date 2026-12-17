@@ -183,3 +183,14 @@ tbody tr:hover { background: #f8fafc; }
 /* small buttons and user actions */
 .btn-small { padding: 6px 10px; font-size: 13px; }
 .actions { flex-wrap: wrap; }
+
+/* attendance */
+.summary { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
+td select, td input {
+  padding: 6px 8px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 14px;
+  background: #fff;
+}
+td input { width: 100%; min-width: 140px; }
